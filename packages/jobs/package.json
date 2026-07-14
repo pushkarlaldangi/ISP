@@ -24,13 +24,13 @@
     "@isp/core": "workspace:*",
     "@isp/db": "workspace:*",
     "@isp/providers": "workspace:*",
-    "drizzle-orm": "^0.38.3",
+    "drizzle-orm": "^0.45.2",
     "postgres": "^3.4.5"
   },
   "devDependencies": {
     "@isp/config": "workspace:*",
     "@types/node": "^22.10.5",
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.1",
     "typescript": "^5.7.3",
     "vitest": "^2.1.8"
   }
